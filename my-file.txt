@@ -1,0 +1,4 @@
+Nama		: Raka Nathanael
+NIM		: 2182032
+Email		: rakasubekti@gmail.com
+Mata Kuliah	: Pemrograman Berbasis Objek (SI)
